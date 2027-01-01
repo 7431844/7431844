@@ -11,5 +11,5 @@
 **也许你需要：**
 
 - 🏢 我的公司：[智典AI 官网](https://zhidianai.site) · [技术博客](https://blog.zhidianai.site)
-- 🧰 开源作品：[LLM_RAG](https://github.com/7431844/LLM_RAG)（openAgent 企业级智能体平台前端）· [douyin-ai-midlong](https://github.com/7431844/zhidian-douyin-ai-midlong)（抖音 AI 中长视频技能：记忆 + 自成长）· [zhidian-film-personal-ai](https://github.com/7431844/zhidian-film-personal-ai)（一条 10 分钟 AI 视频的完整工程）
+- 🧰 我的作品 / 仓库：[LLM_RAG](https://github.com/7431844/LLM_RAG)（openAgent 企业级智能体平台前端）· [douyin-ai-midlong](https://github.com/7431844/zhidian-douyin-ai-midlong)（抖音 AI 中长视频技能：记忆 + 自成长）· [zhidian-film-personal-ai](https://github.com/7431844/zhidian-film-personal-ai)（一条 10 分钟 AI 视频的完整工程）
 - 💬 找我聊聊：[45 分钟免费业务诊断](https://zhidianai.site/diagnosis.html) · 📮 7431844@qq.com
