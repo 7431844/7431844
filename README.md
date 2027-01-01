@@ -14,6 +14,7 @@
 **也许你需要：**
 
 - 🌐 在线作品集：[7431844.github.io/portfolio](https://7431844.github.io/portfolio/)（可视化 · 一键生成海报）
+- 📚 **2026 开源年鉴 Top 50（去重版）**：[开源仓库](https://github.com/7431844/github-top50-2026) · [在线榜单](https://7431844.github.io/github-top50-2026/)（2026 年 GitHub 全站 Top50，同类型只留第一名）
 - 🏢 我的公司：[智典AI 官网](https://zhidianai.site) · [技术博客](https://blog.zhidianai.site)
 - 🧰 开源仓库：[LLM_RAG](https://github.com/7431844/LLM_RAG)（openAgent 企业级智能体平台前端）· [portfolio](https://github.com/7431844/portfolio)（本作品集源码）
 - 💬 找我聊聊：[45 分钟免费业务诊断](https://zhidianai.site/diagnosis.html) · 📮 7431844@qq.com
